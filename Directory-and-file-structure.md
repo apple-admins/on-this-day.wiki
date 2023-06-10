@@ -7,4 +7,4 @@ Each daily file is named using a two-digit month and two-digit day with a .txt f
 This directory and file structure is simple, understandable, and self-sorting. There’s no need to introduce more complexity.
 
 
-[<< Home](../) | [Data Structure >>](Data%20structure)
+[<< Home](home.md) | [Data Structure >>](Data%20structure)
