@@ -28,4 +28,4 @@ For convenience, consider using the [GitHub Desktop.app](https://desktop.github.
 5. Provide a short description of the changes you’re making adn then click Create Pull Request.
 
 
-<< Previous [Home](wiki)          Next: [Data structure](wiki/Data%20structure) >>
+<< Previous [Home](/)          Next: [Data structure](Data%20structure) >>
