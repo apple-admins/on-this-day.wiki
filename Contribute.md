@@ -6,6 +6,8 @@ Adding, modifying, or removing an event requires:
 2. Choose your GitHub account as the owner.
 3. Click Create Fork.
 
+![](images/create-fork.png)
+
 **Editing your copy of the repository**
 
 For convenience, consider using the [GitHub Desktop.app](https://desktop.github.com) to clone your fork to your computer where you can work on the files locally and then update your forked version of the repository.
@@ -24,8 +26,10 @@ For convenience, consider using the [GitHub Desktop.app](https://desktop.github.
 1. From your GitHub repository, click Pull Requests.
 2. Click New Pull Request.
 3. Ensure your fork is pointing to the apple-admins fork and it says **”Able to merge”**.
-4. Click Create Pull Request.
-5. Provide a short description of the changes you’re making adn then click Create Pull Request.
+4. Click Create Pull Request.  
+  ![](images/create-pull-request.png)
+5. Provide a short description of the changes you’re making and then click Create Pull Request.  
+  ![](images/open-pull-request.png)
 
 
 [<< Data Structure](Data%20structure)
